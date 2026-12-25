@@ -1,0 +1,45 @@
+{
+  "_note": "Illustrative schema only; actual paths and counts depend on the run. This is not a platform grading result.",
+  "case_id": "illustrative-example-case",
+  "status": "success",
+  "pptx_path": "/app/output/deck.pptx",
+  "pdf_path": "/app/output/deck.pdf",
+  "preview_dir": "/app/output/previews",
+  "preview_images": ["/app/output/previews/slide_01.png", "/app/output/previews/slide_02.png"],
+  "slide_plan": {
+    "language": "en",
+    "title": "Synthetic Paper: A Compact Method for Robust Example Classification",
+    "authors": "A. Example, B. Example",
+    "venue": "Illustrative Methods Forum, 2026",
+    "slide_count": 9,
+    "max_slides": 9,
+    "narrative": "Title → Research question → Method → Results → Figure evidence → Limitations → Conclusions → Q&A",
+    "limitations": ["The study is limited to synthetic datasets."],
+    "slides": [
+      {
+        "slide_id": "S01",
+        "layout": "title",
+        "title": "Synthetic Paper: A Compact Method for Robust Example Classification",
+        "subtitle": "Illustrative Methods Forum · 2026",
+        "bullets": ["A. Example, B. Example"],
+        "evidence": [{"kind": "front_matter", "locator": "p. 1, title/authors", "quote": "Synthetic Paper: A Compact Method for Robust Example Classification", "confidence": 0.9}],
+        "notes": "Open with the paper title and the single question the talk answers."
+      }
+    ]
+  },
+  "evidence_map": {
+    "by_slide": {
+      "S01": {"title": "Synthetic Paper...", "evidence": [{"locator": "p. 1, title/authors", "quote": "..."}]}
+    }
+  },
+  "audit": {"passed": true, "checks": [], "warnings": [], "score_estimate": 98.0},
+  "uncertainty": [
+    {"issue": "office_render_unavailable", "impact": "PDF/PNG previews are layout previews, not pixel-faithful Office renders.", "evidence": "render_backend=pillow_fallback", "mitigation": "Open in PowerPoint/LibreOffice and export PDF."}
+  ],
+  "limitations": ["The study is limited to synthetic datasets."],
+  "template": {"requested": false, "used": false, "path": null, "error": "", "fallback_default": false},
+  "render": {"render_backend": "pillow_fallback", "fidelity": "layout_preview_not_office_render"},
+  "contract_fields": ["pptx_path", "evidence_map", "audit", "case_id", "status"],
+  "missing_contract_fields": [],
+  "output_contract_original": {}
+}

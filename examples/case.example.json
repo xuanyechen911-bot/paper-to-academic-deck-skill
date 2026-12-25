@@ -1,0 +1,22 @@
+{
+  "case_id": "illustrative-example-case",
+  "paper_path": "sample_paper.md",
+  "slide_count": 9,
+  "language": "en",
+  "audience": "lab meeting",
+  "footer": "Illustrative fixture · not real research",
+  "output_contract": {
+    "pptx_path": "editable presentation file",
+    "pdf_path": "rendered or fallback preview PDF",
+    "preview_images": "list of per-slide preview PNG paths",
+    "slide_plan": "complete slide plan with evidence",
+    "outline": "per-slide summary",
+    "evidence_map": "page/section/figure-level evidence map",
+    "speaker_notes": "notes keyed by slide id",
+    "audit": "structural and evidence audit",
+    "case_id": "input identifier",
+    "status": "success | partial | failed",
+    "uncertainty": "explicit uncertainties and fallbacks",
+    "limitations": "paper limitations and scope"
+  }
+}
